@@ -19,8 +19,9 @@ bundle install
 And now you can add in Gutentag's migrations and update your database:
 
 ```sh
-rake gutentag:install:migrations
-rake db:migrate
+bundle exec rake gutentag:install:migrations
+bundle exec rails generate gutentag:migration_versions
+bundle exec rake db:migrate
 ```
 
 ## Adding to a model
